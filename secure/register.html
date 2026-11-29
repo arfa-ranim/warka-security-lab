@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription sécurisée</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Inscription sécurisée</h2>
+
+    <form action="register.php" method="POST">
+        <label>Nom d'utilisateur :</label><br>
+        <input type="text" name="username" required><br><br>
+
+        <label>Email :</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Mot de passe :</label><br>
+        <input type="password" name="password" required minlength="8"><br><br>
+
+        <button type="submit">S'inscrire</button>
+    </form>
+</div>
+
+</body>
+</html>

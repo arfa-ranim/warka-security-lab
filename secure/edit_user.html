@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Modification sécurisée</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Modification sécurisée d'un utilisateur</h2>
+
+    <form action="edit_user.php" method="POST">
+        <label>ID utilisateur :</label>
+        <input type="number" name="id" min="1" required>
+
+        <label>Nouveau rôle :</label>
+        <select name="role" required>
+            <option value="user">Utilisateur</option>
+            <option value="admin">Administrateur</option>
+        </select>
+
+        <button type="submit">Modifier</button>
+    </form>
+</div>
+</body>
+</html>
